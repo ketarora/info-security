@@ -1,0 +1,27 @@
+# Maven
+/target/
+
+# Eclipse/IntelliJ
+.classpath
+.project
+.settings/
+*.iml
+.idea/
+
+# Build output
+*.class
+
+# Mac
+.DS_Store
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+
+# Generated sources
+/generated-sources/
+
+# Other
+*.swp
